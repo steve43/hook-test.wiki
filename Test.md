@@ -1,1 +1,1 @@
-[[Hello|Home]]
+[[Hello|Home#heyo]]
